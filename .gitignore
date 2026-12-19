@@ -102,3 +102,6 @@ __pycache__/
 
 # Archive
 archive/
+.env.*
+!.env.example
+.venv/
